@@ -14,14 +14,15 @@ def row_text(r):
     hp = int(r.home_points)
     ap = int(r.away_points)
 
+    winner = "home" if hp > ap else "away"
+    margin = abs(hp - ap)
+       
     return (
-        "game | "
-        f"season:{int(r.season)} | "
-        f"date:{date} | "
-        f"home_team_id:{home} | "
-        f"away_team_id:{away} | "
-        f"home_points:{hp} | "
-        f"away_points:{ap} | "
+        f"NBA game on {date} | "
+        f"home_team:{home} scored {hp} points | "
+        f"away_team:{away} scored {ap} points | "
+        f"{winner} team won by {margin} points | "
+        f"season:{int(r.season)}"
     )
 
 
