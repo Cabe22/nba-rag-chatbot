@@ -1,0 +1,284 @@
+[
+  {
+    "answer": {
+      "points": 94
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300511
+      },
+      {
+        "table": "game_details",
+        "id": 22300098
+      },
+      {
+        "table": "game_details",
+        "id": 22300255
+      },
+      {
+        "table": "game_details",
+        "id": 22300863
+      },
+      {
+        "table": "game_details",
+        "id": 22301061
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 0,
+      "winner": 22400055,
+      "score": "106-133",
+      "player_name": "empty string"
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22400055
+      },
+      {
+        "table": "game_details",
+        "id": 22400367
+      },
+      {
+        "table": "game_details",
+        "id": 22400416
+      },
+      {
+        "table": "game_details",
+        "id": 22400981
+      },
+      {
+        "table": "game_details",
+        "id": 22400421
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 0,
+      "winner": "1610612744",
+      "score": "120-114",
+      "player_name": ""
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300393
+      },
+      {
+        "table": "game_details",
+        "id": 22300392
+      },
+      {
+        "table": "game_details",
+        "id": 22300035
+      },
+      {
+        "table": "game_details",
+        "id": 22301221
+      },
+      {
+        "table": "game_details",
+        "id": 22300402
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 0,
+      "player_name": "",
+      "winner": ""
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300435
+      },
+      {
+        "table": "game_details",
+        "id": 22300392
+      },
+      {
+        "table": "game_details",
+        "id": 22300125
+      },
+      {
+        "table": "game_details",
+        "id": 22300449
+      },
+      {
+        "table": "game_details",
+        "id": 22300163
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 0
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22400684
+      },
+      {
+        "table": "game_details",
+        "id": 22300668
+      },
+      {
+        "table": "game_details",
+        "id": 22400705
+      },
+      {
+        "table": "game_details",
+        "id": 22400920
+      },
+      {
+        "table": "game_details",
+        "id": 22401073
+      }
+    ]
+  },
+  {
+    "answer": {
+      "player_name": "",
+      "points": 0,
+      "rebounds": 0,
+      "assists": 0
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22401073
+      },
+      {
+        "table": "game_details",
+        "id": 22400055
+      },
+      {
+        "table": "game_details",
+        "id": 22401082
+      },
+      {
+        "table": "game_details",
+        "id": 22300855
+      },
+      {
+        "table": "game_details",
+        "id": 22400627
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 0
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300669
+      },
+      {
+        "table": "game_details",
+        "id": 22300967
+      },
+      {
+        "table": "game_details",
+        "id": 22300662
+      },
+      {
+        "table": "game_details",
+        "id": 22300872
+      },
+      {
+        "table": "game_details",
+        "id": 22300955
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 14
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22400834
+      },
+      {
+        "table": "game_details",
+        "id": 22400596
+      },
+      {
+        "table": "game_details",
+        "id": 22400684
+      },
+      {
+        "table": "game_details",
+        "id": 22401073
+      },
+      {
+        "table": "game_details",
+        "id": 22400783
+      }
+    ]
+  },
+  {
+    "answer": {
+      "points": 0
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300669
+      },
+      {
+        "table": "game_details",
+        "id": 22300511
+      },
+      {
+        "table": "game_details",
+        "id": 22300648
+      },
+      {
+        "table": "game_details",
+        "id": 22300718
+      },
+      {
+        "table": "game_details",
+        "id": 22300668
+      }
+    ]
+  },
+  {
+    "answer": {
+      "player_name": "",
+      "points": 0
+    },
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300099
+      },
+      {
+        "table": "game_details",
+        "id": 22300255
+      },
+      {
+        "table": "game_details",
+        "id": 22301230
+      },
+      {
+        "table": "game_details",
+        "id": 22300706
+      },
+      {
+        "table": "game_details",
+        "id": 22301075
+      }
+    ]
+  }
+]
