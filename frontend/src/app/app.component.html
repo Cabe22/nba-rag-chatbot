@@ -1,12 +1,51 @@
 <div class="app-container">
-  <h1>AI Engineering Sandbox</h1>
+  <header>
+    <h1>{{ title }}</h1>
+    <button class="clear-btn" (click)="clearChat()">Clear Chat</button>
+  </header>
+     
+  <div class="sample-questions">
+    <p>Try asking:</p>
+    <button *ngFor="let q of sampleQuestions" 
+            (click)="askSampleQuestion(q)" 
+            class="sample-btn">
+      {{ q }}
+    </button>
+  </div>
+
   <div class="chat-container">
     <div class="messages">
-      <div *ngFor="let msg of messages" [ngClass]="msg.sender">{{ msg.text }}</div>
+      <div *ngFor="let msg of messages" 
+           [ngClass]="['message', msg.sender]">
+        <div class="message-header">
+          <span class="sender-label">
+            {{ msg.sender === 'user' ? 'You' : 'NBA Assistant' }}
+          </span>
+          <span class="timestamp">
+            {{ msg.timestamp | date:'short' }}
+          </span>
+        </div>
+        <div class="message-text">{{ msg.text }}</div>
+        <div *ngIf="msg.evidence && msg.evidence.length > 0" class="evidence">
+          <small>Sources: {{ msg.evidence.length }} game records</small>
+        </div>
+      </div>
+         
+      <div *ngIf="isLoading" class="message bot">
+        <div class="typing-indicator">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
     </div>
+       
     <form (ngSubmit)="sendMessage()" class="input-area">
-      <input [(ngModel)]="userInput" name="userInput" placeholder="Type a message..." />
-      <button type="submit">Send</button>
+      <input [(ngModel)]="userInput" 
+             name="userInput" 
+             placeholder="Ask about NBA statistics..." 
+             [disabled]="isLoading" />
+      <button type="submit" [disabled]="isLoading || !userInput.trim()">
+        {{ isLoading ? 'Sending...' : 'Send' }}
+      </button>
     </form>
   </div>
 </div>
