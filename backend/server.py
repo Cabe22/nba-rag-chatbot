@@ -52,7 +52,11 @@ def answer(q: Q):
            
         resp = ollama_generate(
             LLM_MODEL, 
-            f"Answer based on this NBA game data:\n{ctx}\n\nQuestion: {q.question}\nAnswer:"
+            f"Based on this NBA game data, find the HIGHEST scoring team.\n"
+            f"Context:\n{ctx}\n\n"
+            f"Question: {q.question}\n"
+            f"Look at ALL scores carefully and return the maximum value.\n"
+            f"Answer:"
         )
            
         return {
