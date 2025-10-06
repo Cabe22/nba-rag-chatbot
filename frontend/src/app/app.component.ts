@@ -21,10 +21,10 @@ export class AppComponent {
 
   // Sample questions for user guidance
   sampleQuestions = [
-    "Which team scored the most points in a single game?",
-    "What was the highest scoring game?",
-    "Which player had the most points in a game?",
-    "Show me games where the home team won by more than 20 points"
+    "How many points did the Warriors score against the Sacramento Kings on October 27, 2023?",
+    "How many points did Luka Dončić score in the Dallas Mavericks' 148-143 win over the Atlanta Hawks on 1-26-24?",
+    "Which player recorded a triple-double in the Denver Nuggets' 132-121 win over the Utah Jazz on December 30, 2024, and what were his points, rebounds, and assists?",
+    "How many points did Victor Wembanyama score in his NBA debut against the Dallas Mavericks on October 25, 2023?"
   ];
 
   constructor(private chatService: ChatService) {
