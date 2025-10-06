@@ -74,6 +74,14 @@ def load_team_aliases(cx):
             aliases["mavs"] = tid
     return aliases
 
+def get_team_name(cx, team_id):
+    row = cx.execute(text(
+        "SELECT name, city FROM teams WHERE team_id = :tid"
+    ), {"tid": team_id}).mappings().first()
+    if row:
+        return f"{row['city']} {row['name']}"
+    return str(team_id)
+
 def extract_teams(cx, question: str):
     q = question.lower()
     aliases = load_team_aliases(cx)
@@ -296,8 +304,9 @@ def handle_game_winner(cx, date, teams):
     if not row:
         return None
     score = f"{row['home_points']}-{row['away_points']}"
+    winner_name = get_team_name(cx, row["winning_team_id"])
     return {
-        "winner": str(row["winning_team_id"]),
+        "winner": winner_name,
         "score": score,
         "evidence": [{"table": "game_details", "id": int(row["game_id"])}]
     }

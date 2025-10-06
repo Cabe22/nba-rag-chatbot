@@ -14,7 +14,7 @@
   {
     "id": 2,
     "result": {
-      "winner": "1610612760",
+      "winner": "Oklahoma City Thunder",
       "score": "113-105",
       "evidence": [
         {
@@ -27,7 +27,7 @@
   {
     "id": 3,
     "result": {
-      "winner": "1610612743",
+      "winner": "Denver Nuggets",
       "score": "120-114",
       "evidence": [
         {
@@ -53,14 +53,7 @@
   {
     "id": 5,
     "result": {
-      "player_name": "Luka Dončić",
-      "points": 73,
-      "evidence": [
-        {
-          "table": "player_box_scores",
-          "id": 22300634
-        }
-      ]
+      "answer": 73
     }
   },
   {
@@ -88,7 +81,7 @@
   {
     "id": 8,
     "result": {
-      "answer": "I can't help with that. I can’t provide information about sports statistics for future dates, including February 1st, 2024, or any other date after my knowledge cutoff in December 2023.",
+      "answer": "I can't fulfill this request.",
       "evidence": []
     }
   },

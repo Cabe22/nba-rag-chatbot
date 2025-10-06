@@ -313,8 +313,9 @@ def handle_game_winner(cx, date, teams):
     if not row:
         return None
     score = f"{row['home_points']}-{row['away_points']}"
+    winner_name = get_team_name(cx, row["winning_team_id"])
     return {
-        "winner": str(row["winning_team_id"]),
+        "winner": winner_name,
         "score": score,
         "evidence": [{"table": "game_details", "id": int(row["game_id"])}]
     }
@@ -823,7 +824,7 @@ def answer(q: Q):
                 elif "points" in result and "rebounds" in result and "assists" in result:
                     result["answer"] = f"{result['player_name']} recorded a triple-double with {result['points']} points, {result['rebounds']} rebounds, and {result['assists']} assists"
                 elif "winner" in result and "score" in result:
-                    result["answer"] = f"The winner was team {result['winner']} with a final score of {result['score']}"
+                    result["answer"] = f"The {result['winner']} won with a final score of {result['score']}"
                 else:
                     # Generic stat formatting
                     player_name = result.get("player_name", "")
