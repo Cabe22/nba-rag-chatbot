@@ -18,13 +18,14 @@ export class AppComponent {
   messages: Message[] = [];
   userInput = '';
   isLoading = false;
+  showInstructions = false;
 
   // Sample questions for user guidance
   sampleQuestions = [
-    "Which team scored the most points in a single game?",
-    "What was the highest scoring game?",
-    "Which player had the most points in a game?",
-    "Show me games where the home team won by more than 20 points"
+    "How many points did the Warriors score against the Sacramento Kings on October 27, 2023?",
+    "Which team won the 2024 New Year's Eve game between the Thunder and Timberwolves, and what was the final score?",
+    "Which player recorded a triple-double in the Denver Nuggets' 132-121 win over the Utah Jazz on December 30, 2024, and what were his points, rebounds, and assists?",
+    "How many points did Victor Wembanyama score in his NBA debut against the Dallas Mavericks on October 25, 2023?"
   ];
 
   constructor(private chatService: ChatService) {
@@ -34,6 +35,10 @@ export class AppComponent {
       text: 'Welcome! Ask me about NBA statistics from the 2023-24 and 2024-25 seasons.',
       timestamp: new Date()
     });
+  }
+
+  toggleInstructions(): void {
+    this.showInstructions = !this.showInstructions;
   }
 
   sendMessage(): void {
