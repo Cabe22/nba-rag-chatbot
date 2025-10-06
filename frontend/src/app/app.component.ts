@@ -18,6 +18,7 @@ export class AppComponent {
   messages: Message[] = [];
   userInput = '';
   isLoading = false;
+  showInstructions = false;
 
   // Sample questions for user guidance
   sampleQuestions = [
@@ -34,6 +35,10 @@ export class AppComponent {
       text: 'Welcome! Ask me about NBA statistics from the 2023-24 and 2024-25 seasons.',
       timestamp: new Date()
     });
+  }
+
+  toggleInstructions(): void {
+    this.showInstructions = !this.showInstructions;
   }
 
   sendMessage(): void {

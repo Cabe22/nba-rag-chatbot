@@ -3,6 +3,58 @@
     <h1>{{ title }}</h1>
     <button class="clear-btn" (click)="clearChat()">Clear Chat</button>
   </header>
+  
+  <div class="instructions-section">
+    <button class="instructions-toggle" (click)="toggleInstructions()">
+      {{ showInstructions ? '▼' : '▶' }} How to Ask Questions
+    </button>
+    <div *ngIf="showInstructions" class="instructions-content">
+      <h3>Question Format Guide</h3>
+      
+      <div class="instruction-group">
+        <h4>📅 Dates</h4>
+        <p>Use any of these formats:</p>
+        <ul>
+          <li><strong>Month Day, Year:</strong> "October 27, 2023" or "January 26, 2024"</li>
+          <li><strong>MM/DD/YYYY:</strong> "10/27/2023" or "1/26/24"</li>
+          <li><strong>YYYY-MM-DD:</strong> "2023-10-27"</li>
+          <li><strong>Special dates:</strong> "Christmas 2023" or "New Year's Eve 2024"</li>
+        </ul>
+      </div>
+
+      <div class="instruction-group">
+        <h4>🏀 Teams</h4>
+        <p>Mention teams by city, full name, or abbreviation:</p>
+        <ul>
+          <li><strong>City:</strong> "Golden State", "Los Angeles", "Dallas"</li>
+          <li><strong>Full name:</strong> "Warriors", "Lakers", "Mavericks"</li>
+          <li><strong>Abbreviation:</strong> "GSW", "LAL", "DAL"</li>
+          <li><strong>Nicknames:</strong> "Dubs" (Warriors), "Mavs" (Mavericks)</li>
+        </ul>
+      </div>
+
+      <div class="instruction-group">
+        <h4>❓ Question Types</h4>
+        <p>Ask about:</p>
+        <ul>
+          <li><strong>Team scores:</strong> "How many points did [team] score against [team] on [date]?"</li>
+          <li><strong>Game winners:</strong> "Who won the game between [team] and [team] on [date]?"</li>
+          <li><strong>Player stats:</strong> "How many points did [player] score on [date]?"</li>
+          <li><strong>Leading scorers:</strong> "Who was the leading scorer in the [team] vs [team] game on [date]?"</li>
+          <li><strong>Triple-doubles:</strong> "Which player recorded a triple-double in the [team] vs [team] game on [date]?"</li>
+        </ul>
+      </div>
+
+      <div class="instruction-group">
+        <h4>⚠️ Coverage</h4>
+        <p>This assistant covers:</p>
+        <ul>
+          <li>2023-24 and 2024-25 NBA seasons</li>
+          <li>Games involving at least one Western Conference team</li>
+        </ul>
+      </div>
+    </div>
+  </div>
      
   <div class="sample-questions">
     <p>Try asking:</p>
