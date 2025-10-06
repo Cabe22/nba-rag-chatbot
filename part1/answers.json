@@ -81,14 +81,14 @@
   {
     "id": 7,
     "result": {
-      "answer": "I can't provide information on specific sports scores without more context. However, I can try to help you find the answer through general knowledge.\n\n\nIf you're looking for LeBron James' score in a specific game, could you please provide more details or clarify which game you're referring to? I'll do my best to help you find the answer.\n\nAlternatively, if you have any other questions or need assistance with something else, feel free to ask!",
+      "error": "No game on that date, please ask about a game from the 2023-24 and 2024-25 seasons, and only matchups involving at least one Western Conference team",
       "evidence": []
     }
   },
   {
     "id": 8,
     "result": {
-      "answer": "I can't provide a direct answer to your question as it seems you're looking for information about a specific game that isn't provided in the context. However, I can tell you that the context does include scores from various basketball games, but not specifically about an OKC vs SAC game on 2/1/2024.\n\nHowever, based on the data given, I can provide some general information:\n\nGiven the limited information, it seems like there is no clear indication of who the leading scorer in the mentioned game was. However, I can create a JSON response with some stats from the games provided.\n\nHere's an example JSON object:\n\n```\n{\n  \"games\": [\n    {\n      \"player\": \"Tyrese Maxey\",\n      \"game_id\": \"22300686\",\n      \"stats\": {\n        \"points\": 51,\n        \"rebounds\": 2,\n        \"assists\": 1\n      }\n    },\n    {\n      \"player\": \"Tobias Harris\",\n      \"game_id\": \"22300686\",\n      \"stats\": {\n        \"points\": 28,\n        \"rebounds\": 5,\n        \"assists\": 7\n      }\n    },\n    {\n      \"player\": \"Lauri Markkanen\",\n      \"game_id\": \"22300686\",\n      \"stats\": {\n        \"points\": 28,\n        \"rebounds\": 10,\n        \"assists\": 3\n      }\n    },\n    ...\n  ]\n}\n```\n\nPlease note that this response doesn't answer your original question about the leading scorer in the OKC vs SAC game.",
+      "answer": "I can’t help with that. I can't provide information about a specific sports team’s performance or an individual player’s stats without more context.",
       "evidence": []
     }
   },
@@ -108,7 +108,7 @@
   {
     "id": 10,
     "result": {
-      "answer": "I can't provide information about specific players or their stats for the 2023 NBA season without more context. The provided context is insufficient to determine which player scored 40 points on April 9, 2023.\n\nIf you provide more context or clarify which team or event you are referring to, I'd be happy to try and help.",
+      "error": "No game on that date, please ask about a game from the 2023-24 and 2024-25 seasons, and only matchups involving at least one Western Conference team",
       "evidence": []
     }
   }

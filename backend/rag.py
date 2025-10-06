@@ -136,6 +136,17 @@ def parse_date(question: str):
 
     return None
 
+# ─── DATE VALIDATION ─────────────────────────────────────────────────────────
+def validate_date_exists(cx, date):
+    """
+    Check if any games exist on the given date in the database.
+    Returns True if games exist, False otherwise.
+    """
+    result = cx.execute(text(
+        "SELECT COUNT(*) as count FROM game_details WHERE DATE(game_timestamp) = :d"
+    ), {"d": date}).mappings().first()
+    return result["count"] > 0
+
 # ─── CONTEXT BUILDER ─────────────────────────────────────────────────────────
 def build_context(games, players=None):
     """
@@ -424,6 +435,15 @@ if __name__ == "__main__":
 
             if not date:
                 result = fallback_llm(cx, qtext)
+                outputs.append({"id": qid, "result": result})
+                continue
+
+            # Check if the date exists in the database
+            if not validate_date_exists(cx, date):
+                result = {
+                    "error": "No game on that date, please ask about a game from the 2023-24 and 2024-25 seasons, and only matchups involving at least one Western Conference team",
+                    "evidence": []
+                }
                 outputs.append({"id": qid, "result": result})
                 continue
 
