@@ -205,17 +205,21 @@ def semantic_search_games(cx, question: str, limit: int = 10) -> List[Dict]:
     """
     qvec = ollama_embed(EMBED_MODEL, question)
     
-    query = """
+    # Convert list to PostgreSQL vector format string
+    vec_str = '[' + ','.join(map(str, qvec)) + ']'
+    
+    # Use raw SQL to avoid parameter binding issues with ::vector cast
+    query = f"""
     SELECT game_id, game_timestamp, home_team_id, away_team_id, 
            home_points, away_points, winning_team_id,
-           (embedding <=> :qvec::vector) as distance
+           (embedding <=> '{vec_str}'::vector) as distance
     FROM game_details
     WHERE embedding IS NOT NULL
-    ORDER BY embedding <=> :qvec::vector
+    ORDER BY embedding <=> '{vec_str}'::vector
     LIMIT :limit
     """
     
-    results = cx.execute(text(query), {"qvec": qvec, "limit": limit}).mappings().all()
+    results = cx.execute(text(query), {"limit": limit}).mappings().all()
     return [dict(r) for r in results]
 
 def get_games_by_filters(cx, date=None, teams=None, limit=20) -> List[Dict]:
