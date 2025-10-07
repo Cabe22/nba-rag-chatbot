@@ -1,0 +1,120 @@
+# AI Prompts Used for NBA Stats RAG Pipeline
+
+**Models Used:** Claude Sonnet 4.5, Grok, GitHub Copilot
+
+---
+
+## Phase 1: Embedding Improvements
+
+1. **Prompt:** Analyze my current `row_text` function in embed.py for generating embeddings from NBA game data. What semantic information am I missing that would improve retrieval accuracy for questions about game winners, scores, and margins?
+
+2. **Prompt:** Help me rewrite the `row_text` function in embed.py to include winner information and point differential in a natural language format that will improve semantic search for game outcome queries.
+
+---
+
+## Phase 2: RAG Pipeline Architecture
+
+3. **Prompt:** I need to build a question classification system for my NBA RAG pipeline. Create a comprehensive dictionary of question templates covering: team scores, game winners, player stats (points, assists, rebounds, steals, blocks, turnovers), shooting percentages, and season totals.
+
+4. **Prompt:** Write a Python function to extract dates from natural language questions about NBA games, handling formats like "October 27, 2023", "New Year's Eve", "Christmas", and dates with context years.
+
+5. **Prompt:** Create a function to extract team names from user questions by querying the teams table in PostgreSQL, handling both full names and common abbreviations like "Warriors" or "Thunder".
+
+6. **Prompt:** Implement a cosine similarity function in Python to compare question embeddings with my question templates, so I can classify user queries into specific categories.
+
+---
+
+## Phase 3: Comprehensive System Design
+
+7. **Prompt (Grok):** I am working on this assignment in the readme file. I want you to act as if you are a professional AI Engineer looking at this code. Based off of the assignment and the data, think of a numerous different type of NBA statistic questions you could ask and make sure that the code can answer them. I want to make sure that I am not just hardcoding specific questions, I want to be able to handle multiple questions and wording of questions. Take as long as you need to fully think through all of this and then when you are done provide the code that will make this fully operational as an ai chat.
+
+   Here are examples of data from each table:
+   - Game_details: game_id (22401200), season (2024), game_timestamp (2025-04-13 15:30:00.000000), home_team_id (1610612758), away_team_id (1610612756), home_points (109), away_points (98), winning_team_id (1610612758), embedding ([1.1007035,0.10330895,-3.7823482,...])
+   - player_box_scores: game_id (22401200), person_id (1642346), team_id (1610612756), starter (TRUE), seconds (1780.2), points (12), fg2_made (3), fg2_attempted (5), fg3_made (2), fg3_attempted (6), ft_attempted (0), ft_made (0), offensive_reb (6), defensive_reb (4), assists (3), steals (1), blocks (1), turnovers (1), defensive_fouls (1), offensive_fouls (0)
+   - players: player_id (1642402), team_id (1610612750), first_name (Enrique), last_name (Freeman), birth_date (7/29/2000), height (79), weight (220), position (F), draft_year (2024), season_exp (1)
+   - teams: team_id (1610612763), city (Memphis), name (Grizzlies), abbreviation (MEM), conference (West), division (Southwest)
+
+   This is what I am currently getting in my terminal [showing incorrect answers for Q5, Q6, Q7, Q8, Q9, Q10]. Notice that I am getting incorrect answers on some of these and note that for question 7,8, and 10 there is no data for that game because it does not exist in the database since the first game of the 2023-2024 season is 2023-10-24.
+
+---
+
+## Phase 4: Specialized Query Handlers
+
+8. **Prompt:** Design a generic handler function for single-game player statistics (points, assists, rebounds, etc.) that extracts the player name from the question, queries the player_box_scores table with date and team filters, and returns structured results with evidence.
+
+9. **Prompt:** Create a handler for season-total queries that aggregates player statistics across an entire season from the player_box_scores table, including proper evidence tracking of all games used.
+
+10. **Prompt:** Write specialized handlers for percentage calculations (field goal percentage, 3-point percentage) that compute ratios from made/attempted stats for both single games and full seasons.
+
+11. **Prompt:** Build handler functions for complex queries like "leading scorer" and "triple-double" that require joining player_box_scores with game_details and computing multiple conditions.
+
+---
+
+## Phase 5: Main RAG Logic Integration
+
+12. **Prompt:** Refactor my main rag.py script to classify questions using embedding similarity to templates, then route each question to the appropriate specialized handler based on whether it's asking about teams, players, single games, or season totals.
+
+13. **Prompt:** Add date validation to check if games exist for a given date before processing queries, returning helpful error messages for dates outside the 2023-24 and 2024-25 seasons.
+
+14. **Prompt:** Implement a fallback LLM handler for questions that don't match any templates, using semantic search on game_details embeddings with a simplified prompt.
+
+15. **Prompt:** Update my answer generation to parse JSON responses from the LLM, extract structured answer and evidence fields, and handle JSON decode errors gracefully.
+
+---
+
+## Phase 6: Server API Enhancement
+
+16. **Prompt:** Port all the question classification logic, handlers, and routing from my rag.py script into server.py so the FastAPI endpoint can handle the same diverse query types in real-time.
+
+17. **Prompt:** Ensure my `/api/chat` endpoint returns consistent JSON with both "answer" and "evidence" fields for every query type, maintaining compatibility with the frontend.
+
+---
+
+## Phase 7: Testing and Refinement
+
+18. **Prompt (Copilot):** I got this result in my terminal after running this code:
+    ```
+    Processing Q1: How many points did the Warriors score against the Sacramento Kings on October 27, 2023?
+    Answer: {'points': 122, 'evidence': [{'table': 'game_details', 'id': 22300087}]}
+    
+    Processing Q2: Which team won the 2024 New Year's Eve game between the Thunder and Timberwolves, and what was the final score?
+    Answer: {'winner': '1610612760', 'score': '113-105', 'evidence': [{'table': 'game_details', 'id': 22400452}]}
+    
+    [... showing correct answers for Q3-Q6 ...]
+    
+    Processing Q7: How many points did LeBron James score in the LA Lakers' 140-132 victory over the Rockets on January 16, 2023?
+    Answer: {'answer': "I can't help with that.", 'evidence': [], 'message': 'LLM response contained no JSON'}
+    
+    Processing Q8: Who was the leading scorer in OKC's 144-110 victory over SAC on 2/1/2024, and how many points did he score?
+    Answer: {'leading_scorer': {'name': 'Victor Wembanyama', 'points_scored': 41}, 'game_id': '22401226'}
+    
+    Processing Q9: How many points did Victor Wembanyama score in his NBA debut against the Dallas Mavericks on October 25, 2023?
+    Answer: {'points': 126, 'evidence': [{'table': 'game_details', 'id': 22300073}]}
+    
+    Processing Q10: Which player had 40 points on 4/9 in the 2023 NBA Season?
+    Answer: {'player': 'Damian Lillard', 'game_ids': ['22300376']}
+    ```
+    
+    Take a long time to fully think through everything and why this is not working, once you have figured out the solution show me all of the code I need to add.
+
+19. **Prompt:** Review my complete rag.py implementation for edge cases: what happens with misspelled player names, ambiguous dates, or questions about games that don't exist in my dataset?
+
+20. **Prompt:** Analyze the structure of my question templates and handlers. Are there any NBA statistics I'm missing that users might commonly ask about? Should I add support for player efficiency rating or plus-minus stats?
+
+21. **Prompt:** Test my date parsing function with various formats and edge cases. Does it correctly handle leap years, month boundaries, and ambiguous references like "opening night" or "playoffs"?
+
+22. **Prompt:** Fix the player name matching logic - I'm getting results for "Bronny James" when searching for "LeBron James" and incorrect player assignments for leading scorer queries. Implement fuzzy matching or better name parsing.
+
+23. **Prompt:** Add validation to detect when questions reference dates outside the dataset range (before October 24, 2023 or after current season), and return clear error messages explaining the data limitations.
+
+---
+
+## Phase 8: Frontend UX Improvements
+
+24. **Prompt:** Enhance my Angular chat interface to display timestamps for each message, show evidence counts when available, and add a loading state with a typing indicator animation while waiting for responses.
+
+25. **Prompt:** Add a sample questions feature to my chat UI that displays 4 example NBA queries users can click to try, helping them understand what types of questions the system can answer.
+
+26. **Prompt:** Implement a clear chat button and auto-scroll functionality in my Angular component so users can reset the conversation and new messages always scroll into view.
+
+27. **Prompt:** Improve the SCSS styling for my chat interface with: better message bubbles (user messages in blue, bot in gray), smooth animations, a modern color scheme, and custom scrollbar styling.
