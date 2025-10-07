@@ -1,0 +1,572 @@
+[
+  {
+    "question": "How many points did the Sacramento Kings score against the Denver Nuggets on 2025-04-09?",
+    "context": "On 2025-04-09, the Sacramento Kings scored 116 points against the Denver Nuggets.",
+    "game_id": 22401165
+  },
+  {
+    "question": "How many points did the Phoenix Suns score against the Golden State Warriors on 2025-04-08?",
+    "context": "On 2025-04-08, the Phoenix Suns scored 95 points against the Golden State Warriors.",
+    "game_id": 22401154
+  },
+  {
+    "question": "Who won the game between San Antonio Spurs and Toronto Raptors on 2025-04-13?",
+    "context": "The San Antonio Spurs won the game on 2025-04-13 by 7 points. Final score: San Antonio Spurs 125, Toronto Raptors 118.",
+    "game_id": 22401197
+  },
+  {
+    "question": "Who won the game between Atlanta Hawks and Utah Jazz on 2025-04-06?",
+    "context": "The Atlanta Hawks won the game on 2025-04-06 by 13 points. Final score: Atlanta Hawks 147, Utah Jazz 134.",
+    "game_id": 22401136
+  },
+  {
+    "question": "How many points did Nikola Joki\u0107 score in the Denver Nuggets vs Minnesota Timberwolves game on 2025-04-01?",
+    "context": "Nikola Joki\u0107 scored 61 points in the game between Denver Nuggets vs Minnesota Timberwolves on 2025-04-01.",
+    "game_id": 22401102
+  },
+  {
+    "question": "Who won the game between Boston Celtics and Phoenix Suns on 2025-04-04?",
+    "context": "The Boston Celtics won the game on 2025-04-04 by 20 points. Final score: Boston Celtics 123, Phoenix Suns 103.",
+    "game_id": 22401120
+  },
+  {
+    "question": "How many points did Shai Gilgeous-Alexander score in the Golden State Warriors vs Oklahoma City Thunder game on 2025-01-29?",
+    "context": "Shai Gilgeous-Alexander scored 52 points in the game between Golden State Warriors vs Oklahoma City Thunder on 2025-01-29.",
+    "game_id": 22400673
+  },
+  {
+    "question": "Who won the game between Dallas Mavericks and Los Angeles Lakers on 2025-04-09?",
+    "context": "The Los Angeles Lakers won the game on 2025-04-09 by 15 points. Final score: Dallas Mavericks 97, Los Angeles Lakers 112.",
+    "game_id": 22401159
+  },
+  {
+    "question": "How many assists did Shai Gilgeous-Alexander have against the opponent on 2025-03-03?",
+    "context": "Shai Gilgeous-Alexander recorded 7 assists in the Oklahoma City Thunder vs Houston Rockets game on 2025-03-03.",
+    "game_id": 22400879
+  },
+  {
+    "question": "How many points did Stephen Curry score in the Orlando Magic vs Golden State Warriors game on 2025-02-27?",
+    "context": "Stephen Curry scored 56 points in the game between Orlando Magic vs Golden State Warriors on 2025-02-27.",
+    "game_id": 22400845
+  },
+  {
+    "question": "Who won the game between Philadelphia 76ers and Minnesota Timberwolves on 2025-04-05?",
+    "context": "The Minnesota Timberwolves won the game on 2025-04-05 by 5 points. Final score: Philadelphia 76ers 109, Minnesota Timberwolves 114.",
+    "game_id": 22401130
+  },
+  {
+    "question": "How many points did Stephen Curry score in the Atlanta Hawks vs Golden State Warriors game on 2024-02-03?",
+    "context": "Stephen Curry scored 60 points in the game between Atlanta Hawks vs Golden State Warriors on 2024-02-03.",
+    "game_id": 22300699
+  },
+  {
+    "question": "How many points did the Milwaukee Bucks score against the Minnesota Timberwolves on 2025-04-08?",
+    "context": "On 2025-04-08, the Milwaukee Bucks scored 110 points against the Minnesota Timberwolves.",
+    "game_id": 22401152
+  },
+  {
+    "question": "How many points did James Harden score in the LA Clippers vs Detroit Pistons game on 2025-03-05?",
+    "context": "James Harden scored 50 points in the game between LA Clippers vs Detroit Pistons on 2025-03-05.",
+    "game_id": 22400898
+  },
+  {
+    "question": "How many points did Victor Wembanyama score in the San Antonio Spurs vs Washington Wizards game on 2024-11-13?",
+    "context": "Victor Wembanyama scored 50 points in the game between San Antonio Spurs vs Washington Wizards on 2024-11-13.",
+    "game_id": 22400224
+  },
+  {
+    "question": "How many points did Luka Don\u010di\u0107 score in the Atlanta Hawks vs Dallas Mavericks game on 2024-01-26?",
+    "context": "Luka Don\u010di\u0107 scored 73 points in the game between Atlanta Hawks vs Dallas Mavericks on 2024-01-26.",
+    "game_id": 22300634
+  },
+  {
+    "question": "Who won the game between Oklahoma City Thunder and Los Angeles Lakers on 2025-04-08?",
+    "context": "The Oklahoma City Thunder won the game on 2025-04-08 by 16 points. Final score: Oklahoma City Thunder 136, Los Angeles Lakers 120.",
+    "game_id": 22401153
+  },
+  {
+    "question": "How many assists did Jerami Grant have against the opponent on 2024-02-08?",
+    "context": "Jerami Grant recorded 6 assists in the Portland Trail Blazers vs Detroit Pistons game on 2024-02-08.",
+    "game_id": 22300741
+  },
+  {
+    "question": "Who won the game between Memphis Grizzlies and Minnesota Timberwolves on 2025-04-10?",
+    "context": "The Minnesota Timberwolves won the game on 2025-04-10 by 16 points. Final score: Memphis Grizzlies 125, Minnesota Timberwolves 141.",
+    "game_id": 22401170
+  },
+  {
+    "question": "Who won the game between Memphis Grizzlies and Dallas Mavericks on 2025-04-13?",
+    "context": "The Memphis Grizzlies won the game on 2025-04-13 by 35 points. Final score: Memphis Grizzlies 132, Dallas Mavericks 97.",
+    "game_id": 22401194
+  },
+  {
+    "question": "How many points did the LA Clippers score against the San Antonio Spurs on 2025-04-08?",
+    "context": "On 2025-04-08, the LA Clippers scored 122 points against the San Antonio Spurs.",
+    "game_id": 22401155
+  },
+  {
+    "question": "Who won the game between Portland Trail Blazers and Golden State Warriors on 2025-04-11?",
+    "context": "The Golden State Warriors won the game on 2025-04-11 by 17 points. Final score: Portland Trail Blazers 86, Golden State Warriors 103.",
+    "game_id": 22401183
+  },
+  {
+    "question": "How many points did the Golden State Warriors score against the LA Clippers on 2025-04-13?",
+    "context": "On 2025-04-13, the Golden State Warriors scored 119 points against the LA Clippers.",
+    "game_id": 22401198
+  },
+  {
+    "question": "Who won the game between Phoenix Suns and Oklahoma City Thunder on 2025-04-09?",
+    "context": "The Oklahoma City Thunder won the game on 2025-04-09 by 13 points. Final score: Phoenix Suns 112, Oklahoma City Thunder 125.",
+    "game_id": 22401164
+  },
+  {
+    "question": "How many points did Anthony Edwards score in the Minnesota Timberwolves vs Chicago Bulls game on 2025-02-05?",
+    "context": "Anthony Edwards scored 49 points in the game between Minnesota Timberwolves vs Chicago Bulls on 2025-02-05.",
+    "game_id": 22400723
+  },
+  {
+    "question": "How many assists did De'Aaron Fox have against the opponent on 2024-11-15?",
+    "context": "De'Aaron Fox recorded 7 assists in the Sacramento Kings vs Minnesota Timberwolves game on 2024-11-15.",
+    "game_id": 22400020
+  },
+  {
+    "question": "How many points did the Memphis Grizzlies score against the Minnesota Timberwolves on 2025-04-10?",
+    "context": "On 2025-04-10, the Memphis Grizzlies scored 125 points against the Minnesota Timberwolves.",
+    "game_id": 22401170
+  },
+  {
+    "question": "How many points did the Memphis Grizzlies score against the Dallas Mavericks on 2025-04-13?",
+    "context": "On 2025-04-13, the Memphis Grizzlies scored 132 points against the Dallas Mavericks.",
+    "game_id": 22401194
+  },
+  {
+    "question": "How many points did Shai Gilgeous-Alexander score in the Oklahoma City Thunder vs Utah Jazz game on 2025-01-22?",
+    "context": "Shai Gilgeous-Alexander scored 54 points in the game between Oklahoma City Thunder vs Utah Jazz on 2025-01-22.",
+    "game_id": 22400618
+  },
+  {
+    "question": "How many points did Karl-Anthony Towns score in the Minnesota Timberwolves vs Charlotte Hornets game on 2024-01-22?",
+    "context": "Karl-Anthony Towns scored 62 points in the game between Minnesota Timberwolves vs Charlotte Hornets on 2024-01-22.",
+    "game_id": 22300610
+  },
+  {
+    "question": "How many points did the Phoenix Suns score against the Oklahoma City Thunder on 2025-04-09?",
+    "context": "On 2025-04-09, the Phoenix Suns scored 112 points against the Oklahoma City Thunder.",
+    "game_id": 22401164
+  },
+  {
+    "question": "How many points did the Portland Trail Blazers score against the San Antonio Spurs on 2025-04-06?",
+    "context": "On 2025-04-06, the Portland Trail Blazers scored 120 points against the San Antonio Spurs.",
+    "game_id": 22401139
+  },
+  {
+    "question": "Who won the game between New York Knicks and Phoenix Suns on 2025-04-06?",
+    "context": "The New York Knicks won the game on 2025-04-06 by 14 points. Final score: New York Knicks 112, Phoenix Suns 98.",
+    "game_id": 22401140
+  },
+  {
+    "question": "How many points did Shai Gilgeous-Alexander score in the Oklahoma City Thunder vs Phoenix Suns game on 2025-02-05?",
+    "context": "Shai Gilgeous-Alexander scored 50 points in the game between Oklahoma City Thunder vs Phoenix Suns on 2025-02-05.",
+    "game_id": 22400724
+  },
+  {
+    "question": "Who won the game between Charlotte Hornets and Memphis Grizzlies on 2025-04-08?",
+    "context": "The Memphis Grizzlies won the game on 2025-04-08 by 24 points. Final score: Charlotte Hornets 100, Memphis Grizzlies 124.",
+    "game_id": 22401146
+  },
+  {
+    "question": "How many points did the San Antonio Spurs score against the Cleveland Cavaliers on 2025-04-04?",
+    "context": "On 2025-04-04, the San Antonio Spurs scored 113 points against the Cleveland Cavaliers.",
+    "game_id": 22401124
+  },
+  {
+    "question": "How many points did Jamal Murray score in the Denver Nuggets vs Portland Trail Blazers game on 2025-02-12?",
+    "context": "Jamal Murray scored 55 points in the game between Denver Nuggets vs Portland Trail Blazers on 2025-02-12.",
+    "game_id": 22400780
+  },
+  {
+    "question": "How many points did the New Orleans Pelicans score against the Milwaukee Bucks on 2025-04-06?",
+    "context": "On 2025-04-06, the New Orleans Pelicans scored 107 points against the Milwaukee Bucks.",
+    "game_id": 22400617
+  },
+  {
+    "question": "How many points did the Cleveland Cavaliers score against the Sacramento Kings on 2025-04-06?",
+    "context": "On 2025-04-06, the Cleveland Cavaliers scored 113 points against the Sacramento Kings.",
+    "game_id": 22401138
+  },
+  {
+    "question": "How many points did the New York Knicks score against the Phoenix Suns on 2025-04-06?",
+    "context": "On 2025-04-06, the New York Knicks scored 112 points against the Phoenix Suns.",
+    "game_id": 22401140
+  },
+  {
+    "question": "How many points did the Denver Nuggets score against the Indiana Pacers on 2025-04-06?",
+    "context": "On 2025-04-06, the Denver Nuggets scored 120 points against the Indiana Pacers.",
+    "game_id": 22401142
+  },
+  {
+    "question": "Who won the game between Los Angeles Lakers and Houston Rockets on 2025-04-11?",
+    "context": "The Los Angeles Lakers won the game on 2025-04-11 by 31 points. Final score: Los Angeles Lakers 140, Houston Rockets 109.",
+    "game_id": 22401185
+  },
+  {
+    "question": "Who won the game between Portland Trail Blazers and Los Angeles Lakers on 2025-04-13?",
+    "context": "The Portland Trail Blazers won the game on 2025-04-13 by 28 points. Final score: Portland Trail Blazers 109, Los Angeles Lakers 81.",
+    "game_id": 22401199
+  },
+  {
+    "question": "Who won the game between LA Clippers and Houston Rockets on 2025-04-09?",
+    "context": "The LA Clippers won the game on 2025-04-09 by 17 points. Final score: LA Clippers 134, Houston Rockets 117.",
+    "game_id": 22401166
+  },
+  {
+    "question": "How many points did De'Aaron Fox score in the Sacramento Kings vs Minnesota Timberwolves game on 2024-11-15?",
+    "context": "De'Aaron Fox scored 60 points in the game between Sacramento Kings vs Minnesota Timberwolves on 2024-11-15.",
+    "game_id": 22400020
+  },
+  {
+    "question": "How many points did Anthony Edwards score in the Minnesota Timberwolves vs Washington Wizards game on 2024-04-09?",
+    "context": "Anthony Edwards scored 51 points in the game between Minnesota Timberwolves vs Washington Wizards on 2024-04-09.",
+    "game_id": 22301152
+  },
+  {
+    "question": "Who won the game between Portland Trail Blazers and San Antonio Spurs on 2025-04-06?",
+    "context": "The Portland Trail Blazers won the game on 2025-04-06 by 11 points. Final score: Portland Trail Blazers 120, San Antonio Spurs 109.",
+    "game_id": 22401139
+  },
+  {
+    "question": "How many points did Devin Booker score in the Indiana Pacers vs Phoenix Suns game on 2024-01-26?",
+    "context": "Devin Booker scored 62 points in the game between Indiana Pacers vs Phoenix Suns on 2024-01-26.",
+    "game_id": 22300636
+  },
+  {
+    "question": "Who won the game between LA Clippers and San Antonio Spurs on 2025-04-08?",
+    "context": "The LA Clippers won the game on 2025-04-08 by 5 points. Final score: LA Clippers 122, San Antonio Spurs 117.",
+    "game_id": 22401155
+  },
+  {
+    "question": "How many points did the Portland Trail Blazers score against the Golden State Warriors on 2025-04-11?",
+    "context": "On 2025-04-11, the Portland Trail Blazers scored 86 points against the Golden State Warriors.",
+    "game_id": 22401183
+  },
+  {
+    "question": "Who won the game between Chicago Bulls and Portland Trail Blazers on 2025-04-04?",
+    "context": "The Chicago Bulls won the game on 2025-04-04 by 5 points. Final score: Chicago Bulls 118, Portland Trail Blazers 113.",
+    "game_id": 22401122
+  },
+  {
+    "question": "How many points did Shai Gilgeous-Alexander score in the Oklahoma City Thunder vs Houston Rockets game on 2025-03-03?",
+    "context": "Shai Gilgeous-Alexander scored 51 points in the game between Oklahoma City Thunder vs Houston Rockets on 2025-03-03.",
+    "game_id": 22400879
+  },
+  {
+    "question": "How many points did CJ McCollum score in the New Orleans Pelicans vs Washington Wizards game on 2025-01-03?",
+    "context": "CJ McCollum scored 50 points in the game between New Orleans Pelicans vs Washington Wizards on 2025-01-03.",
+    "game_id": 22400472
+  },
+  {
+    "question": "How many assists did Jalen Brunson have against the opponent on 2023-12-15?",
+    "context": "Jalen Brunson recorded 9 assists in the Phoenix Suns vs New York Knicks game on 2023-12-15.",
+    "game_id": 22300333
+  },
+  {
+    "question": "Who won the game between Denver Nuggets and Indiana Pacers on 2025-04-06?",
+    "context": "The Indiana Pacers won the game on 2025-04-06 by 5 points. Final score: Denver Nuggets 120, Indiana Pacers 125.",
+    "game_id": 22401142
+  },
+  {
+    "question": "Who won the game between Phoenix Suns and Golden State Warriors on 2025-04-08?",
+    "context": "The Golden State Warriors won the game on 2025-04-08 by 38 points. Final score: Phoenix Suns 95, Golden State Warriors 133.",
+    "game_id": 22401154
+  },
+  {
+    "question": "How many points did the Detroit Pistons score against the Memphis Grizzlies on 2025-04-05?",
+    "context": "On 2025-04-05, the Detroit Pistons scored 103 points against the Memphis Grizzlies.",
+    "game_id": 22401129
+  },
+  {
+    "question": "How many assists did Jalen Brunson have against the opponent on 2024-03-29?",
+    "context": "Jalen Brunson recorded 6 assists in the San Antonio Spurs vs New York Knicks game on 2024-03-29.",
+    "game_id": 22301070
+  },
+  {
+    "question": "How many points did the Golden State Warriors score against the Houston Rockets on 2025-04-06?",
+    "context": "On 2025-04-06, the Golden State Warriors scored 96 points against the Houston Rockets.",
+    "game_id": 22401143
+  },
+  {
+    "question": "Who won the game between Detroit Pistons and Memphis Grizzlies on 2025-04-05?",
+    "context": "The Memphis Grizzlies won the game on 2025-04-05 by 6 points. Final score: Detroit Pistons 103, Memphis Grizzlies 109.",
+    "game_id": 22401129
+  },
+  {
+    "question": "How many points did the Sacramento Kings score against the Phoenix Suns on 2025-04-13?",
+    "context": "On 2025-04-13, the Sacramento Kings scored 109 points against the Phoenix Suns.",
+    "game_id": 22401200
+  },
+  {
+    "question": "How many points did the Detroit Pistons score against the Sacramento Kings on 2025-04-07?",
+    "context": "On 2025-04-07, the Detroit Pistons scored 117 points against the Sacramento Kings.",
+    "game_id": 22401144
+  },
+  {
+    "question": "Who won the game between Phoenix Suns and San Antonio Spurs on 2025-04-11?",
+    "context": "The Phoenix Suns won the game on 2025-04-11 by 19 points. Final score: Phoenix Suns 117, San Antonio Spurs 98.",
+    "game_id": 22401182
+  },
+  {
+    "question": "Who won the game between LA Clippers and Dallas Mavericks on 2025-04-04?",
+    "context": "The LA Clippers won the game on 2025-04-04 by 23 points. Final score: LA Clippers 114, Dallas Mavericks 91.",
+    "game_id": 22401127
+  },
+  {
+    "question": "How many points did Devin Booker score in the New Orleans Pelicans vs Phoenix Suns game on 2024-01-19?",
+    "context": "Devin Booker scored 52 points in the game between New Orleans Pelicans vs Phoenix Suns on 2024-01-19.",
+    "game_id": 22300588
+  },
+  {
+    "question": "Who won the game between Minnesota Timberwolves and Brooklyn Nets on 2025-04-11?",
+    "context": "The Minnesota Timberwolves won the game on 2025-04-11 by 26 points. Final score: Minnesota Timberwolves 117, Brooklyn Nets 91.",
+    "game_id": 22401179
+  },
+  {
+    "question": "Who won the game between Milwaukee Bucks and New Orleans Pelicans on 2025-04-10?",
+    "context": "The Milwaukee Bucks won the game on 2025-04-10 by 25 points. Final score: Milwaukee Bucks 136, New Orleans Pelicans 111.",
+    "game_id": 22401161
+  },
+  {
+    "question": "Who won the game between New Orleans Pelicans and Milwaukee Bucks on 2025-04-06?",
+    "context": "The Milwaukee Bucks won the game on 2025-04-06 by 4 points. Final score: New Orleans Pelicans 107, Milwaukee Bucks 111.",
+    "game_id": 22400617
+  },
+  {
+    "question": "How many points did the Minnesota Timberwolves score against the Utah Jazz on 2025-04-13?",
+    "context": "On 2025-04-13, the Minnesota Timberwolves scored 116 points against the Utah Jazz.",
+    "game_id": 22401195
+  },
+  {
+    "question": "How many points did the LA Clippers score against the Dallas Mavericks on 2025-04-05?",
+    "context": "On 2025-04-05, the LA Clippers scored 135 points against the Dallas Mavericks.",
+    "game_id": 22401132
+  },
+  {
+    "question": "Who won the game between Cleveland Cavaliers and Sacramento Kings on 2025-04-06?",
+    "context": "The Sacramento Kings won the game on 2025-04-06 by 7 points. Final score: Cleveland Cavaliers 113, Sacramento Kings 120.",
+    "game_id": 22401138
+  },
+  {
+    "question": "Who won the game between New Orleans Pelicans and Miami Heat on 2025-04-11?",
+    "context": "The Miami Heat won the game on 2025-04-11 by 49 points. Final score: New Orleans Pelicans 104, Miami Heat 153.",
+    "game_id": 22401177
+  },
+  {
+    "question": "Who won the game between Milwaukee Bucks and Minnesota Timberwolves on 2025-04-08?",
+    "context": "The Milwaukee Bucks won the game on 2025-04-08 by 7 points. Final score: Milwaukee Bucks 110, Minnesota Timberwolves 103.",
+    "game_id": 22401152
+  },
+  {
+    "question": "How many points did the LA Clippers score against the Houston Rockets on 2025-04-09?",
+    "context": "On 2025-04-09, the LA Clippers scored 134 points against the Houston Rockets.",
+    "game_id": 22401166
+  },
+  {
+    "question": "How many points did Devin Booker score in the New Orleans Pelicans vs Phoenix Suns game on 2024-04-01?",
+    "context": "Devin Booker scored 52 points in the game between New Orleans Pelicans vs Phoenix Suns on 2024-04-01.",
+    "game_id": 22301092
+  },
+  {
+    "question": "How many points did the Brooklyn Nets score against the New Orleans Pelicans on 2025-04-08?",
+    "context": "On 2025-04-08, the Brooklyn Nets scored 119 points against the New Orleans Pelicans.",
+    "game_id": 22401150
+  },
+  {
+    "question": "How many points did Joel Embiid score in the Philadelphia 76ers vs San Antonio Spurs game on 2024-01-22?",
+    "context": "Joel Embiid scored 70 points in the game between Philadelphia 76ers vs San Antonio Spurs on 2024-01-22.",
+    "game_id": 22300608
+  },
+  {
+    "question": "How many points did the Oklahoma City Thunder score against the Los Angeles Lakers on 2025-04-06?",
+    "context": "On 2025-04-06, the Oklahoma City Thunder scored 99 points against the Los Angeles Lakers.",
+    "game_id": 22401135
+  },
+  {
+    "question": "How many points did Stephen Curry score in the Memphis Grizzlies vs Golden State Warriors game on 2025-04-01?",
+    "context": "Stephen Curry scored 52 points in the game between Memphis Grizzlies vs Golden State Warriors on 2025-04-01.",
+    "game_id": 22401100
+  },
+  {
+    "question": "How many points did the Los Angeles Lakers score against the Houston Rockets on 2025-04-11?",
+    "context": "On 2025-04-11, the Los Angeles Lakers scored 140 points against the Houston Rockets.",
+    "game_id": 22401185
+  },
+  {
+    "question": "Who won the game between Sacramento Kings and LA Clippers on 2025-04-11?",
+    "context": "The LA Clippers won the game on 2025-04-11 by 1 points. Final score: Sacramento Kings 100, LA Clippers 101.",
+    "game_id": 22401184
+  },
+  {
+    "question": "How many points did Tyrese Maxey score in the San Antonio Spurs vs Philadelphia 76ers game on 2024-04-07?",
+    "context": "Tyrese Maxey scored 52 points in the game between San Antonio Spurs vs Philadelphia 76ers on 2024-04-07.",
+    "game_id": 22301140
+  },
+  {
+    "question": "How many assists did Stephen Curry have against the opponent on 2025-04-01?",
+    "context": "Stephen Curry recorded 8 assists in the Memphis Grizzlies vs Golden State Warriors game on 2025-04-01.",
+    "game_id": 22401100
+  },
+  {
+    "question": "Who won the game between Sacramento Kings and Phoenix Suns on 2025-04-13?",
+    "context": "The Sacramento Kings won the game on 2025-04-13 by 11 points. Final score: Sacramento Kings 109, Phoenix Suns 98.",
+    "game_id": 22401200
+  },
+  {
+    "question": "Who won the game between Los Angeles Lakers and New Orleans Pelicans on 2025-04-04?",
+    "context": "The Los Angeles Lakers won the game on 2025-04-04 by 16 points. Final score: Los Angeles Lakers 124, New Orleans Pelicans 108.",
+    "game_id": 22401126
+  },
+  {
+    "question": "How many points did the New Orleans Pelicans score against the Miami Heat on 2025-04-11?",
+    "context": "On 2025-04-11, the New Orleans Pelicans scored 104 points against the Miami Heat.",
+    "game_id": 22401177
+  },
+  {
+    "question": "How many assists did Tyrese Maxey have against the opponent on 2024-04-07?",
+    "context": "Tyrese Maxey recorded 7 assists in the San Antonio Spurs vs Philadelphia 76ers game on 2024-04-07.",
+    "game_id": 22301140
+  },
+  {
+    "question": "Who won the game between Golden State Warriors and Denver Nuggets on 2025-04-04?",
+    "context": "The Golden State Warriors won the game on 2025-04-04 by 14 points. Final score: Golden State Warriors 118, Denver Nuggets 104.",
+    "game_id": 22401125
+  },
+  {
+    "question": "How many points did the Utah Jazz score against the Oklahoma City Thunder on 2025-04-11?",
+    "context": "On 2025-04-11, the Utah Jazz scored 111 points against the Oklahoma City Thunder.",
+    "game_id": 22401181
+  },
+  {
+    "question": "How many points did the Chicago Bulls score against the Portland Trail Blazers on 2025-04-04?",
+    "context": "On 2025-04-04, the Chicago Bulls scored 118 points against the Portland Trail Blazers.",
+    "game_id": 22401122
+  },
+  {
+    "question": "How many points did the Houston Rockets score against the Denver Nuggets on 2025-04-13?",
+    "context": "On 2025-04-13, the Houston Rockets scored 111 points against the Denver Nuggets.",
+    "game_id": 22401193
+  },
+  {
+    "question": "How many points did the Sacramento Kings score against the LA Clippers on 2025-04-11?",
+    "context": "On 2025-04-11, the Sacramento Kings scored 100 points against the LA Clippers.",
+    "game_id": 22401184
+  },
+  {
+    "question": "How many points did the Philadelphia 76ers score against the Minnesota Timberwolves on 2025-04-05?",
+    "context": "On 2025-04-05, the Philadelphia 76ers scored 109 points against the Minnesota Timberwolves.",
+    "game_id": 22401130
+  },
+  {
+    "question": "How many points did Nikola Joki\u0107 score in the Washington Wizards vs Denver Nuggets game on 2024-12-07?",
+    "context": "Nikola Joki\u0107 scored 56 points in the game between Washington Wizards vs Denver Nuggets on 2024-12-07.",
+    "game_id": 22400341
+  },
+  {
+    "question": "How many points did the Los Angeles Lakers score against the New Orleans Pelicans on 2025-04-04?",
+    "context": "On 2025-04-04, the Los Angeles Lakers scored 124 points against the New Orleans Pelicans.",
+    "game_id": 22401126
+  },
+  {
+    "question": "How many points did the LA Clippers score against the Dallas Mavericks on 2025-04-04?",
+    "context": "On 2025-04-04, the LA Clippers scored 114 points against the Dallas Mavericks.",
+    "game_id": 22401127
+  },
+  {
+    "question": "Who won the game between Golden State Warriors and San Antonio Spurs on 2025-04-09?",
+    "context": "The San Antonio Spurs won the game on 2025-04-09 by 3 points. Final score: Golden State Warriors 111, San Antonio Spurs 114.",
+    "game_id": 22401163
+  },
+  {
+    "question": "Who won the game between San Antonio Spurs and Cleveland Cavaliers on 2025-04-04?",
+    "context": "The Cleveland Cavaliers won the game on 2025-04-04 by 1 points. Final score: San Antonio Spurs 113, Cleveland Cavaliers 114.",
+    "game_id": 22401124
+  },
+  {
+    "question": "How many points did the Golden State Warriors score against the San Antonio Spurs on 2025-04-09?",
+    "context": "On 2025-04-09, the Golden State Warriors scored 111 points against the San Antonio Spurs.",
+    "game_id": 22401163
+  },
+  {
+    "question": "How many points did Joel Embiid score in the Philadelphia 76ers vs Minnesota Timberwolves game on 2023-12-20?",
+    "context": "Joel Embiid scored 51 points in the game between Philadelphia 76ers vs Minnesota Timberwolves on 2023-12-20.",
+    "game_id": 22300367
+  },
+  {
+    "question": "How many points did Jalen Brunson score in the Phoenix Suns vs New York Knicks game on 2023-12-15?",
+    "context": "Jalen Brunson scored 50 points in the game between Phoenix Suns vs New York Knicks on 2023-12-15.",
+    "game_id": 22300333
+  },
+  {
+    "question": "How many points did Jalen Brunson score in the San Antonio Spurs vs New York Knicks game on 2024-03-29?",
+    "context": "Jalen Brunson scored 61 points in the game between San Antonio Spurs vs New York Knicks on 2024-03-29.",
+    "game_id": 22301070
+  },
+  {
+    "question": "Who won the game between New Orleans Pelicans and Oklahoma City Thunder on 2025-04-13?",
+    "context": "The Oklahoma City Thunder won the game on 2025-04-13 by 15 points. Final score: New Orleans Pelicans 100, Oklahoma City Thunder 115.",
+    "game_id": 22401196
+  },
+  {
+    "question": "How many points did the Atlanta Hawks score against the Utah Jazz on 2025-04-06?",
+    "context": "On 2025-04-06, the Atlanta Hawks scored 147 points against the Utah Jazz.",
+    "game_id": 22401136
+  },
+  {
+    "question": "How many points did the Charlotte Hornets score against the Memphis Grizzlies on 2025-04-08?",
+    "context": "On 2025-04-08, the Charlotte Hornets scored 100 points against the Memphis Grizzlies.",
+    "game_id": 22401146
+  },
+  {
+    "question": "How many points did the Minnesota Timberwolves score against the Brooklyn Nets on 2025-04-11?",
+    "context": "On 2025-04-11, the Minnesota Timberwolves scored 117 points against the Brooklyn Nets.",
+    "game_id": 22401179
+  },
+  {
+    "question": "Who won the game between Utah Jazz and Portland Trail Blazers on 2025-04-09?",
+    "context": "The Utah Jazz won the game on 2025-04-09 by 7 points. Final score: Utah Jazz 133, Portland Trail Blazers 126.",
+    "game_id": 22401162
+  },
+  {
+    "question": "How many points did Tyrese Maxey score in the Utah Jazz vs Philadelphia 76ers game on 2024-02-01?",
+    "context": "Tyrese Maxey scored 51 points in the game between Utah Jazz vs Philadelphia 76ers on 2024-02-01.",
+    "game_id": 22300686
+  },
+  {
+    "question": "How many points did the Portland Trail Blazers score against the Los Angeles Lakers on 2025-04-13?",
+    "context": "On 2025-04-13, the Portland Trail Blazers scored 109 points against the Los Angeles Lakers.",
+    "game_id": 22401199
+  },
+  {
+    "question": "Who won the game between Utah Jazz and Oklahoma City Thunder on 2025-04-11?",
+    "context": "The Oklahoma City Thunder won the game on 2025-04-11 by 34 points. Final score: Utah Jazz 111, Oklahoma City Thunder 145.",
+    "game_id": 22401181
+  },
+  {
+    "question": "How many points did the Dallas Mavericks score against the Toronto Raptors on 2025-04-11?",
+    "context": "On 2025-04-11, the Dallas Mavericks scored 124 points against the Toronto Raptors.",
+    "game_id": 22401178
+  },
+  {
+    "question": "How many points did the Boston Celtics score against the Phoenix Suns on 2025-04-04?",
+    "context": "On 2025-04-04, the Boston Celtics scored 123 points against the Phoenix Suns.",
+    "game_id": 22401120
+  },
+  {
+    "question": "How many points did the New Orleans Pelicans score against the Oklahoma City Thunder on 2025-04-13?",
+    "context": "On 2025-04-13, the New Orleans Pelicans scored 100 points against the Oklahoma City Thunder.",
+    "game_id": 22401196
+  },
+  {
+    "question": "How many points did the Phoenix Suns score against the San Antonio Spurs on 2025-04-11?",
+    "context": "On 2025-04-11, the Phoenix Suns scored 117 points against the San Antonio Spurs.",
+    "game_id": 22401182
+  }
+]
