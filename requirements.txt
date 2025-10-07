@@ -10,3 +10,5 @@ orjson
 pydantic
 transformers
 torch
+sentence-transformers
+scikit-learn
