@@ -2,12 +2,152 @@
 
 Answer the questions listed in the Part 3 section of Submission Requirements. Do NOT use any AI tools for this section. Limit each response to 500 words or fewer.
 
-1. 
+1.  To build this project I went through these important steps: preparing the data, creating embeddings, designing how to retrieve information,
+    and making it easy to use.
 
-2.
+    I started by loading the NBA game data from CSV files into a PostgreSQL database with the four main tables. In addition, the first major challenge
+    was making sure the data was clean and properly formatted because at first my system would get the data but return wrong answers, so I double 
+    checked that the data was correct in the database. Furthermore, I spent time debugging my SQL queries and table relationships, using AI tools 
+    like Claude, Copilot, and Grok to help find issues. I gave detailed prompts explaining the assignment and asking these tools to act as professional
+    AI engineers reviewing my code. By doing this I actually fixed problems with date filtering, team ID matching, and table joins, ensuring my queries
+    returned accurate, verifiable results.
 
-3.
+    For the embedding design, I used Ollama's nomic-embed-text model to create 768-dimensional vectors for each game. I formatted each game as a 
+    narrative sentence describing the teams, date, score, and winner, which made the embeddings semantically meaningful. These embeddings were stored 
+    in the database with an HNSW index for efficient searching using the pgvector extension.
 
-4.
+    My retrieval strategy combined multiple approaches. Furthermore, I built a system that first extracts key information from questions, like player 
+    names, team names, dates, and what statistics the user wants. Then I used keyword-based routing to direct different question types to specialized 
+    handlers. For example, questions about winners, points scored, or triple-doubles each go to different functions. When this rule-based approach can’t
+    handle a question, I made semantic search as a fallback, finding games with embeddings most similar to the question.
 
-5. 
+    To be completely honest, the hardest part of this project was time management. I have other assignments, including a big exam on the 8th, so 
+    balancing studying with this project meant that I couldn’t implement everything that I wanted to. In the feature/update-part1-backend-setup branch 
+    you can see what I wanted to do. I originally planned to build a system with full semantic search, smart matching for player names, and detailed 
+    stats coverage. But because of time constraints, I switched to a simpler setup that uses rule-based routing. It was quicker to build and easier to 
+    debug. Even though my first idea was more advanced, the system I built works well and gives accurate answers.
+
+    For prompt engineering, I gave the language model clear instructions and structured game data, telling it to only respond using the information 
+    provided. I kept improving the prompts to make the answers shorter and more accurate. 
+
+    The user experience is straightforward, a interface where users type questions and receive answers. I made sure the system handles invalid dates. 
+    Through systematic testing of different question variations and AI-assisted debugging, I built a functional system that balances sophistication 
+    with practical constraints, demonstrating that working code is better than perfect designs that never get finished.
+
+2.  My background combines real-world experience and academic training that helped me build this RAG pipeline. As a Data Scientist at Compassion 
+    International, I’ve worked a lot with SQL and database optimization, skills that were essential for querying NBA stats and making sure the data 
+    was accurate. I used my experience building data models and creating procedures with SQL to fix issues with joins and filters that were causing 
+    wrong answers early on.
+
+    In school, I’ve taken courses like Database Design, Machine Learning, and Data Analysis, which gave me the foundation to understand embeddings and 
+    vector databases. I also built an AI chatbot for Cairn Athletics using LangChain and OpenAI, which taught me prompt engineering and how to work 
+    with language models, skills I used when designing prompts for the Llama model in this project. My ongoing Weather Data Pipeline project has 
+    helped me learn how to build full data systems with error handling and validation, which I applied to the question-answering pipeline here.
+
+    I’m confident in Python, which I used throughout this project. Pandas helped me clean and format the NBA data, and my SQL skills were key for 
+    writing accurate queries across multiple tables. I’ve also worked with APIs and real-time data, which made it easier to integrate Ollama’s 
+    embedding and language models. I’m comfortable with GitHub and GitLab, so version control was smooth during development.
+
+    This project helped me grow in several areas. I got hands-on experience with vector databases, going beyond theory to actually implement pgvector 
+    and build HNSW indexes. I also improved my debugging skills by testing different types of questions and using AI tools with detailed prompts to 
+    find and fix issues.
+
+    Looking ahead, I want to learn more about scaling RAG systems and making them production-ready. Furthermore, I’m curious about caching frequent 
+    questions, scoring answer confidence, and handling vague queries. In addition, I also want to explore how to evaluate RAG systems, like building 
+    ground-truth datasets and tracking performance over time. I’m interested in using named entity recognition models to improve entity extraction, 
+    instead of relying on regex.
+
+    Finally, I’d love to learn more about deploying RAG systems in real-world apps, especially how to monitor performance, support multiple users, and 
+    build feedback loops where users can help improve the system. I’m also excited to dive deeper into advanced prompt engineering and make language 
+    models more reliable when working with structured data like stats.
+
+3.  First, I would look at spacing, like where offensive players are when a shot is taken. Furthermore, by comparing successful and unsuccessful 
+    possessions, I could see which setups lead to better shots. For example, does spreading players to the three-point line help create driving lanes? 
+    I’d use heat maps to show these patterns.
+
+    Next, I’d study defense. By tracking how close defenders are to their matchups, I could tell when teams switch to zone, double-team a player, or 
+    rotate to help. This helps answer questions like “How do they defend pick-and-rolls?” or “When do they leave shooters open?” Then, I’d look at how 
+    players move without the ball. In addition, tracking movement over time would show which cuts and screens lead to open shots. For example, does a 
+    screen at the top of the key work better than one on the wing?
+
+    Also, I would take the time to focus on studying passing because by connecting passes with player positions, I could see which passing patterns 
+    lead to good shots. I could answer things like “How many passes lead to a good look?” or “Which players move the ball best together?” In addition, 
+    for fast breaks, I’d track how quickly players move up the court after a rebound. I’d measure how many players cross half-court quickly and where 
+    they go to get scoring chances.
+
+    I’d also look at matchups, who guards who. Furthermore, this would show which defenders teams try to attack, when switches happen, and how teams 
+    create better shot opportunities.
+
+    To make this useful, I would build dashboards that show these patterns clearly. Coaches could filter by opponent, game type, or time period to see 
+    how strategies change. I’d also set up alerts for patterns that lead to success, like “When we pass five times and players move a lot, we shoot 
+    better.”
+
+    The goal is to turn raw data into insights coaches can use, not just showing what happened, but why it worked and how to repeat it or stop it.
+
+4.  Feature 1: Fatigue and Injury Risk Detection
+    I would track how players move, especially their knees, hips, and stride throughout the game. If their form starts to break down (like knees turning 
+    inward or shorter jumps), it could mean they’re tired or at risk of injury. Coming from an athlete I know how important this is.
+    To detect this, I would use machine learning models like Random Forests or XGBoost. I would compare data from games before injuries to normal games
+    and look for patterns. I would also track how movement changes quarter by quarter. Tools: Python, scikit-learn, Pandas, and Plotly for dashboards.
+
+    Feature 2: Defensive Stance Scoring
+
+    Good defense starts with good posture. I would measure things like how low players bend, how far apart their feet are, and how aligned their 
+    shoulders are. Then I would score their stance and see how it relates to defensive success, like stopping drives or forcing turnovers. I know a lot 
+    of players that do not put any focus on defensive stance, so by showing them the data, they might realize how important it is to have a good stance.
+
+    I would use deep learning (CNNs) to classify good vs. poor stances based on body data. Tools: TensorFlow or PyTorch, OpenCV for video, and SQL for 
+    storing metrics.
+
+    Feature 3: Shooting Form Consistency
+
+    Great shooters have consistent form. Furthermore, I would track elbow angles, wrist position, follow-through, and release point for every shot. Then 
+    I would compare each shot to the player’s “ideal form” using a technique called dynamic time warping (DTW). If a shot looks very different, it might 
+    explain a miss.
+
+    I would also use PCA to simplify the data and LSTM models to predict shot success based on motion. Tools: NumPy, SciPy, TensorFlow (LSTM), and 
+    scikit-learn for PCA.
+
+    How I would Explore the Data
+
+    First, I would visualize player movements in 3D to see which joints matter most. In addition, I would calculate useful metrics like joint angles, 
+    speed, and symmetry instead of using raw coordinates.
+
+    Because this data is huge, I would store structured metrics in PostgreSQL and use a time-series database like InfluxDB for the fast-moving skeletal 
+    data. For processing, I would use Apache Spark or Dask to handle the volume.
+
+    The goal is to turn complex body tracking into simple, useful insights that help coaches improve performance and reduce injuries.
+
+5.  To help the front office make better decisions, I would build a document-based RAG system that is similar to this NBA stats project, but focused 
+    on analyzing reports and notes.
+
+    I would start by putting all scouting reports, medical notes, and contract memos into a database with helpful tags like date, author, type of 
+    document, and which players or teams are mentioned. In addition, I would use Python tools like PyPDF2 and python-docx to pull text from different 
+    file types. For messy notes, I would clean up the formatting and make sure names and abbreviations are consistent.
+
+    Instead of splitting documents randomly, I would break them into meaningful sections, like offense, defense, or contract terms, so the system 
+    understands the context better.
+
+    Step two, I would use an embedding model (like OpenAI’s or an open-source one) to turn each section into a vector. These vectors would go into a 
+    database like Pinecone or Weaviate, making it easy to search by meaning. For example, someone could ask “Which guards are strong defenders and good 
+    leaders?” and get the right parts of scouting reports instantly.
+
+    I would keep separate collections for different document types so the system knows how to handle scouting language vs. contract details.
+
+    The next step would be to apply natural language processing to pull out useful details, like player names, teams, dates, and contract values. Also, 
+    I would run sentiment analysis to flag strengths (“great shooter”) and concerns (“injury risk”).
+
+    To find patterns, I would use keyword extraction and topic modeling. This could show which players get compared to NBA stars or what common issues 
+    show up in overseas prospects.
+
+    My fourth step I would use large language models to answer questions like “Summarize Player X’s decision-making” or “Compare Player A and B’s 
+    defense.” The model could also spot contradictions, like when recent reports don’t match older ones.
+
+    I would carefully design prompts so the model cites sources, shows uncertainty when needed, and highlights disagreements instead of making things up.
+
+    In the next step, to keep the system reliable, I would add a feedback loop where staff rate the answers. Furthermore, if something is wrong, it gets
+    flagged and used to improve the system. In addition, I would also build checks to compare summaries with the original documents to catch mistakes.
+
+    Last step, I would build tools that fit how teams already work, like a Slack bot for quick questions, a dashboard for draft prep, and auto-generated 
+    reports before trade deadlines. The system would also surface important info, like medical concerns when a player becomes available. This turns 
+    scattered notes into a smart, searchable system that helps teams make better decisions faster.
